@@ -27,16 +27,15 @@ TARGET_BOOTANIMATION_HALF_RES := true
 TARGET_SCREEN_HEIGHT := 2400
 TARGET_SCREEN_WIDTH := 1080
 
-## Inherit some common Lineage stuff
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+## Inherit some common Matrixx stuff
+$(call inherit-product, vendor/matrixx/config/common_full_phone.mk)
 
-# Lightning
-LIGHTNING_BUILD_TYPE := OFFICIAL
-LIGHTNINGOS_MAINTAINER := MODEDGES
+# MatrixxRevived
+MATRIXX_MAINTAINER := MODEDGES
 WITH_GMS := true
 
 ## Device identifier, this must come after all inclusions
-PRODUCT_NAME := lineage_f62
+PRODUCT_NAME := matrixx_f62
 PRODUCT_DEVICE := f62
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := SM-E625F
